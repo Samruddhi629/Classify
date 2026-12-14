@@ -60,7 +60,7 @@ iris-flower-prediction/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/iris-flower-prediction.git
+git clone https://github.com/Samruddhi629/Classify.git
 ```
 
 ### 2. Navigate to the Project Directory
